@@ -1,0 +1,108 @@
+.container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.first{
+  display: flex;
+  width: 100%;
+  height: 30vh;
+  margin: 1%;
+}
+
+.leftdiv{
+  display: flex;
+  width: 33.33vw;
+  align-items: center;
+  justify-content: center;
+  background-color: #ff0000;
+  color: white;
+}
+
+.middlediv{
+  display: flex;
+  width: 33.33vw;
+  align-items: center;
+  justify-content: center;
+  background-color: #2d72ba;
+  color: white;
+}
+
+.rightdiv{
+  display: flex;
+  width: 33.33vw;
+  align-items: center;
+  justify-content: center;
+  background-color: #ff0000;
+  color: white;
+}
+
+
+.middle{
+  display: flex;
+  width: 100%;
+  height: 30vh;
+  margin: 1%;
+}
+
+.middleleft{
+  display: flex;
+  width: 40vw;
+  align-items: center;
+  justify-content: center;
+  background-color: #ff0000;
+  color: white;
+}
+
+.middlesecond{
+  display: flex;
+  width: 20vw;
+  align-items: center;
+  justify-content: center;
+  background-color: #2d72ba;
+  color: white;
+}
+
+.middleright{
+  display: flex;
+  width: 40vw;
+  align-items: center;
+  justify-content: center;
+  background-color: #ff0000;
+  color: white;
+}
+
+.third{
+  display: flex;
+  width: 100%;
+  height: 30vh;
+  margin: 1%;
+}
+
+.thirdleft{
+  display: flex;
+  width: 46vw;
+  align-items: center;
+  justify-content: center;
+  background-color: #ff0000;
+  color: white;
+}
+
+.thirdmiddle{
+  display: flex;
+  width: 8vw;
+  align-items: center;
+  justify-content: center;
+  background-color: #2d72ba;
+  color: white;
+}
+
+.thirdright{
+  display: flex;
+  width: 46vw;
+  align-items: center;
+  justify-content: center;
+  background-color: #ff0000;
+  color: white;
+}
